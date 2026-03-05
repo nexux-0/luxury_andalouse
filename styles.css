@@ -1,0 +1,76 @@
+/* Base resets and smooth scrolling adjustments */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Typography adjustments */
+h1, h2, h3, h4, h5, h6, .font-serif {
+    letter-spacing: 0.02em;
+}
+
+/* Hide scrollbar for clean look but allow scrolling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1A1A1A;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #B87333;
+}
+
+/* Menu Item Hover Effects */
+.menu-item-card {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.menu-item-card:hover {
+    transform: translateX(8px);
+    background-color: #FAFAFA;
+}
+
+.menu-item-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 1px;
+    background-color: #D4AF37;
+    transition: width 0.3s ease;
+}
+
+.menu-item-card:hover::after {
+    width: 100%;
+}
+
+/* Navbar blur adjustment */
+#navbar.scrolled {
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Loader (optional if needed) */
+.page-loader {
+    position: fixed;
+    inset: 0;
+    background-color: #1A1A1A;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease;
+}

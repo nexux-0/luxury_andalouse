@@ -1,0 +1,66 @@
+{
+  "menu":[
+    {
+      "category": "Moroccan Specialties",
+      "items":[
+        { "name": "Tajine Poulet", "description": "Traditional Moroccan chicken tajine with olives and preserved lemons.", "price": "60 MAD" },
+        { "name": "الدجاج بالدغميرة", "description": "Authentic roasted chicken with rich onion and olive daghmira sauce.", "price": "65 MAD" },
+        { "name": "كبدة (Liver)", "description": "Sautéed liver in traditional Moroccan spices and herbs.", "price": "55 MAD" },
+        { "name": "Tajine Viande", "description": "Slow-cooked beef tajine with prunes, roasted almonds, and sesame seeds.", "price": "75 MAD" }
+      ]
+    },
+    {
+      "category": "Main Courses",
+      "items":[
+        { "name": "Émincé De Poulet", "description": "Sliced chicken breast in a creamy mushroom sauce, served with fries or rice.", "price": "55 MAD" },
+        { "name": "Grillade Mixte", "description": "Selection of premium grilled meats with traditional sides.", "price": "85 MAD" },
+        { "name": "Brochettes de Viande", "description": "Tender marinated beef skewers grilled to perfection.", "price": "60 MAD" }
+      ]
+    },
+    {
+      "category": "Salads",
+      "items":[
+        { "name": "Salade Niçoise Luxury", "description": "Fresh tuna, olives, eggs, tomatoes, and crisp greens in a house vinaigrette.", "price": "45 MAD" },
+        { "name": "Salade Marocaine", "description": "Finely diced tomatoes, cucumbers, and onions with fresh herbs.", "price": "25 MAD" },
+        { "name": "Salade Variée", "description": "A rich platter of seasonal mixed salads and vegetables.", "price": "40 MAD" }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "items":[
+        { "name": "Tiramisu", "description": "Classic Italian dessert with coffee-soaked ladyfingers and mascarpone.", "price": "35 MAD" },
+        { "name": "Flan Traditionnel", "description": "Smooth caramel custard.", "price": "20 MAD" },
+        { "name": "Salade de Fruits", "description": "Fresh seasonal fruit salad.", "price": "25 MAD" }
+      ]
+    },
+    {
+      "category": "Beverages",
+      "items":[
+        { "name": "Expresso Gourmet Caramel", "description": "Rich espresso blended with sweet caramel.", "price": "25 MAD" },
+        { "name": "Café Royal", "description": "Signature house coffee blend.", "price": "20 MAD" },
+        { "name": "Thé à la Menthe", "description": "Traditional Moroccan mint tea pot.", "price": "15 MAD" },
+        { "name": "Jus d'Orange Frais", "description": "Freshly squeezed orange juice.", "price": "20 MAD" }
+      ]
+    }
+  ],
+  "gallery":[
+    "https://images.unsplash.com/photo-1542314831-c6a4d14272ce?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop"
+  ],
+  "testimonials":[
+    {
+      "text": "The spacious and elegant atmosphere is matched only by the quality of their Moroccan tajines. Perfect for a family meal during our travels.",
+      "author": "Youssef B."
+    },
+    {
+      "text": "Exceptional service and friendly staff. The 'Dajaj b'daghmira' was perfectly cooked. Highly recommend for anyone passing through Meknès.",
+      "author": "Sarah M."
+    },
+    {
+      "text": "A luxurious dining experience that feels welcoming. The interior is bright, clean, and beautifully decorated in Moroccan style.",
+      "author": "Karim T."
+    }
+  ]
+}

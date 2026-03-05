@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Luxury Andalous | Meknès</title>
+    <meta name="description" content="A Luxurious Moroccan & International Dining Experience in Meknès. Best restaurant in Meknès for Moroccan cuisine, tajines, and elegant family dining.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: {
+                            cream: '#FAFAFA',
+                            beige: '#F5F5DC',
+                            gold: '#D4AF37',
+                            copper: '#B87333',
+                            burgundy: '#601A24',
+                            brown: '#3E2723',
+                            dark: '#1A1A1A'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans:['Lato', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="bg-luxury-cream text-luxury-dark font-sans antialiased selection:bg-luxury-gold selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-luxury-gold/20" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif font-bold text-luxury-burgundy tracking-wide">
+                Luxury Andalous
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-semibold text-luxury-brown">
+                <a href="#about" class="hover:text-luxury-gold transition-colors">About</a>
+                <a href="#menu" class="hover:text-luxury-gold transition-colors">Menu</a>
+                <a href="#gallery" class="hover:text-luxury-gold transition-colors">Gallery</a>
+                <a href="#contact" class="hover:text-luxury-gold transition-colors">Contact</a>
+            </div>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="tel:+212660790627" class="flex items-center space-x-2 text-luxury-brown hover:text-luxury-gold transition-colors">
+                    <i data-lucide="phone" class="w-4 h-4"></i>
+                    <span class="font-bold">+212 6 60 79 06 27</span>
+                </a>
+            </div>
+            <button class="md:hidden text-luxury-brown" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1542314831-c6a4d14272ce?q=80&w=2070&auto=format&fit=crop" alt="Luxury Andalous Interior" class="w-full h-full object-cover scale-105" id="hero-img">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-luxury-dark/90"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto mt-16">
+            <h2 class="text-luxury-gold uppercase tracking-[0.3em] text-sm md:text-base font-semibold mb-6 gs-reveal">Welcome to Meknès</h2>
+            <h1 class="text-5xl md:text-7xl font-serif text-white mb-6 leading-tight gs-reveal">Moroccan & International <br><span class="italic text-luxury-cream/90">Refined Dining</span></h1>
+            <p class="text-lg md:text-xl text-gray-200 font-light mb-10 gs-reveal">A spacious, elegant atmosphere for family meals, travelers, and culinary explorers.</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 gs-reveal">
+                <a href="#menu" class="px-8 py-4 bg-luxury-gold text-white uppercase tracking-widest text-sm font-bold hover:bg-luxury-copper transition-all duration-300 w-full sm:w-auto text-center border border-luxury-gold">View Full Menu</a>
+                <a href="https://wa.me/212660790627" target="_blank" class="px-8 py-4 bg-transparent text-white uppercase tracking-widest text-sm font-bold border border-white/50 hover:bg-white/10 transition-all duration-300 w-full sm:w-auto flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-luxury-cream relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="gs-fade-up">
+                    <h3 class="text-luxury-copper uppercase tracking-widest text-sm font-bold mb-2">Our Story</h3>
+                    <h2 class="text-4xl md:text-5xl font-serif text-luxury-burgundy mb-6">A Tradition of Excellence</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed font-light text-lg">
+                        Located near the Péage Autoroute Meknes-Est in Boufkran, Restaurant Luxury Andalous offers a modern, spacious, and welcoming environment. Whether you're a local resident or a traveler seeking comfort, our elegant interiors provide the perfect backdrop for a memorable meal.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed font-light text-lg">
+                        We pride ourselves on combining authentic Moroccan traditions with international flavors. From our signature Tajines to premium grilled meats and fresh salads, every dish is crafted with passion. Open 24/7, we are always ready to serve you with warm hospitality.
+                    </p>
+                    <div class="mt-8 grid grid-cols-2 gap-6 border-t border-luxury-gold/20 pt-8">
+                        <div>
+                            <h4 class="text-3xl font-serif text-luxury-brown mb-1">24/7</h4>
+                            <p class="text-sm text-gray-500 uppercase tracking-wider">Always Open</p>
+                        </div>
+                        <div>
+                            <h4 class="text-3xl font-serif text-luxury-brown mb-1">500+</h4>
+                            <p class="text-sm text-gray-500 uppercase tracking-wider">Happy Reviews</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative gs-fade-left">
+                    <div class="aspect-[4/5] overflow-hidden rounded-sm shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop" alt="Restaurant Ambiance" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="absolute -bottom-8 -left-8 w-48 h-48 bg-luxury-gold/10 -z-10 rounded-full blur-2xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-24 bg-white relative">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/arabesque.png')] opacity-[0.03] pointer-events-none"></div>
+        <div class="max-w-5xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 gs-fade-up">
+                <h3 class="text-luxury-copper uppercase tracking-widest text-sm font-bold mb-2">Culinary Art</h3>
+                <h2 class="text-4xl md:text-5xl font-serif text-luxury-burgundy">Our Menu</h2>
+                <div class="w-24 h-px bg-luxury-gold mx-auto mt-6"></div>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12 gs-fade-up" id="menu-categories">
+                <!-- Injected via JS -->
+            </div>
+
+            <!-- Menu Items Container -->
+            <div id="menu-container" class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
+                <!-- Injected via JS -->
+            </div>
+            
+            <div class="text-center mt-16 gs-fade-up">
+                <p class="text-sm text-gray-500 italic">Menu subject to slight variations based on fresh ingredient availability.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 bg-luxury-dark text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gs-fade-up">
+                <div>
+                    <h3 class="text-luxury-gold uppercase tracking-widest text-sm font-bold mb-2">Visual Journey</h3>
+                    <h2 class="text-4xl md:text-5xl font-serif text-white">The Experience</h2>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="gallery-container">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 bg-luxury-beige/30">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <i data-lucide="quote" class="w-12 h-12 text-luxury-gold mx-auto mb-8 opacity-50"></i>
+            <h2 class="text-3xl md:text-4xl font-serif text-luxury-burgundy mb-12 gs-fade-up">What Our Guests Say</h2>
+            
+            <div id="testimonial-container" class="relative min-h-[200px] gs-fade-up">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="py-0 flex flex-col md:flex-row border-t border-luxury-gold/20">
+        <div class="w-full md:w-1/2 bg-luxury-burgundy text-white py-24 px-12 lg:px-24 flex flex-col justify-center">
+            <h3 class="text-luxury-gold uppercase tracking-widest text-sm font-bold mb-2 gs-fade-up">Visit Us</h3>
+            <h2 class="text-4xl font-serif mb-10 gs-fade-up">Location & Contact</h2>
+            
+            <div class="space-y-8 gs-fade-up">
+                <div class="flex items-start space-x-4">
+                    <i data-lucide="map-pin" class="w-6 h-6 text-luxury-gold shrink-0 mt-1"></i>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Address</h4>
+                        <p class="text-gray-300 font-light">Boufkran, near Péage Autoroute Meknes-Est,<br>Route principale, Meknès 50000, Morocco</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-4">
+                    <i data-lucide="clock" class="w-6 h-6 text-luxury-gold shrink-0 mt-1"></i>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Opening Hours</h4>
+                        <p class="text-gray-300 font-light">Open 24h/24<br>Dine-in & Takeaway available</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-4">
+                    <i data-lucide="phone" class="w-6 h-6 text-luxury-gold shrink-0 mt-1"></i>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Contact</h4>
+                        <p class="text-gray-300 font-light">+212 6 60 79 06 27</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 flex gap-4 gs-fade-up">
+                <a href="tel:+212660790627" class="px-6 py-3 bg-luxury-gold text-white uppercase tracking-wider text-xs font-bold hover:bg-luxury-copper transition-colors">Call Now</a>
+                <a href="https://wa.me/212660790627" target="_blank" class="px-6 py-3 bg-[#25D366] text-white uppercase tracking-wider text-xs font-bold hover:bg-[#128C7E] transition-colors flex items-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+        
+        <div class="w-full md:w-1/2 min-h-[400px] bg-gray-200">
+            <!-- Simulated Map Image or Iframe embed. For visual perfection, using a map styling -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3314.938084797669!2d-5.519498624469733!3d33.83456607323985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda04f183d85ad71%3A0xf076908b59194f4f!2sRestaurant%20Luxury%20Andalous!5e0!3m2!1sen!2sus!4v1709639521000!5m2!1sen!2sus" width="100%" height="100%" style="border:0; min-height: 100%; filter: grayscale(20%) contrast(1.1);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-dark text-gray-400 py-8 border-t border-white/10 text-center">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-sm font-light">&copy; 2026 Restaurant Luxury Andalous. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-luxury-gold transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-luxury-gold transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-luxury-gold transition-colors"><i data-lucide="map" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <script type="module" src="./app.js"></script>
+    <script type="module" src="./menu_renderer.js"></script>
+</body>
+</html>
